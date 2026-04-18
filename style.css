@@ -1,0 +1,103 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #f4f4f4;
+  color: #000;
+}
+
+/* Transições suaves */
+body, table, th, td, input, select, button {
+  transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
+}
+
+/* Modo dark */
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark table {
+  background: #1e1e1e;
+}
+
+body.dark th, 
+body.dark td {
+  border: 1px solid #444;
+}
+
+body.dark input,
+body.dark select,
+body.dark button {
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+/* Form */
+form input, form select, form button {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Botão geral */
+button {
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Botão deletar */
+.deletar {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.deletar:hover {
+  background: #c0392b;
+}
+
+/* Saldo */
+#saldo {
+  font-weight: bold;
+}
+
+.positivo {
+  color: #2ecc71;
+}
+
+.negativo {
+  color: #e74c3c;
+}
+
+.botao {
+  display: flex;
+  justify-content: right;
+}
+
+#toggleTema {
+  padding: 3px;
+  border-radius: 5px;
+  outline: none;
+}

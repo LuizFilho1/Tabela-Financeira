@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle Financeiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="botao">
+    <button id="toggleTema">🌙 Modo Dark</button>
+  </div>
+  <h1>Controle Financeiro</h1>
+
+  <form id="form">
+    <input type="date" id="data" required>
+    <input type="text" id="descricao" placeholder="Descrição" required>
+
+    <select id="tipo">
+      <option value="entrada">Entrada</option>
+      <option value="saida">Saída</option>
+    </select>
+
+    <input type="number" id="valor" placeholder="Valor" required>
+
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <h2>Saldo: R$ <span id="saldo">0.00</span></h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Data</th>
+        <th>Descrição</th>
+        <th>Tipo</th>
+        <th>Valor</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="tabela"></tbody>
+  </table>
+
+  <script src="main.js"></script>
+</body>
+</html>
